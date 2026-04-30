@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4A - Pick Your Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">Assignment 4A</p>
+            <h1>Pick Your Application</h1>
+            <div class="header-info">
+                <p><strong>Author:</strong> Miantong Zhang</p>
+                <p><strong>Course:</strong> IS586</p>
+                <p><strong>System:</strong> Notion Database Interface</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="page-nav">
+        <a href="index.html">Home</a>
+        <a href="4a.html" aria-current="page">4A</a>
+        <a href="4b.html">4B</a>
+        <a href="4c.html">4C</a>
+        <a href="4d.html">4D</a>
+        <a href="4e.html">4E</a>
+    </nav>
+
+    <main>
+        <section id="overview">
+            <h2>Project Overview</h2>
+            <p>
+                This project analyzes the usability of the Notion database interface. Notion is an all-in-one
+                productivity website/app that lets users take notes, manage tasks, organize information, and
+                collaborate on projects in a single workspace. Notion also allows users to manage structured
+                information using databases. The focus of this project is the database filtering and property
+                management interface. These features are powerful but may be difficult for beginners to discover and
+                understand. The goal of this project is to analyze usability problems and propose design improvements
+                that make the interface easier to use.
+            </p>
+        </section>
+
+        <section id="system-description">
+            <h2>System Description</h2>
+            <p>
+                Notion utilizes a flexible database structure that allows users to store information in various
+                formats, such as Table, Board, or List views. At its core, the system relies on properties,
+                customizable data fields like tags, dates, and checkboxes that define the content of each entry.
+            </p>
+            <p>
+                Users interact with these databases by defining property types and applying filters to sort or hide
+                specific data. While the table view resembles a traditional spreadsheet, the interaction model for
+                adding complex filters and modifying property metadata requires navigating several layers of nested
+                menus.
+            </p>
+        </section>
+
+        <section id="task-exploration">
+            <h2>Task Exploration</h2>
+            <div class="task-item">
+                <h3>Task 0: Database Creation</h3>
+                <p>Created a test database in Notion to serve as the environment for testing various features and layouts.</p>
+            </div>
+            <div class="task-item">
+                <h3>Task 1: Basic Filtering</h3>
+                <p>Attempted to filter the task list to show only entries where "Priority" was set to "High."</p>
+            </div>
+            <div class="task-item">
+                <h3>Task 2: Advanced Filtering</h3>
+                <p>Created a compound filter using multiple logic gates (Priority and Due Date) to isolate specific urgent tasks.</p>
+            </div>
+            <div class="task-item">
+                <h3>Task 3: Property Modification</h3>
+                <p>Edited a property type within the database, changing a "Text" field to a "Select" menu to test data migration behavior.</p>
+            </div>
+        </section>
+
+        <section id="usability-problems">
+            <h2>Usability Problems</h2>
+
+            <article>
+                <h3>Discoverability Problems</h3>
+                <p>Key features, such as the filter and sort buttons, are represented by small, unlabelled icons. For new users, these critical tools often blend into the background, making it difficult to realize the database has advanced viewing capabilities.</p>
+            </article>
+
+            <article>
+                <h3>Too Many Steps</h3>
+                <p>Performing simple actions like changing a property's data type or renaming a column requires three to four clicks through cascading menus. This high interaction cost makes rapid iteration of database structures feel sluggish.</p>
+            </article>
+
+            <article>
+                <h3>Confusing Terminology</h3>
+                <p>Notion uses unique terms like "Relation," "Rollup," and "Formula." Without prior database knowledge, users struggle to differentiate between these property types, leading to a steep learning curve for basic organization.</p>
+            </article>
+
+            <article>
+                <h3>Poor Visual Hierarchy</h3>
+                <p>When filters are active, they are indicated by tiny labels at the top of the table. These labels lack sufficient visual contrast, leading users to believe data is missing when, in fact, a filter is simply hiding it.</p>
+            </article>
+
+            <article>
+                <h3>Weak Error Prevention</h3>
+                <p>Changing a property type (e.g., from Text to Number) can result in immediate data loss if the content is incompatible. Notion provides minimal warning before the change is finalized, making it easy for users to accidentally delete information.</p>
+            </article>
+        </section>
+
+        <section id="screenshots">
+            <h2>Screenshots</h2>
+            <div class="screenshot-grid">
+                <figure>
+                    <img src="images/4a/screenshot1.png" alt="Notion Database Table View showing rows and columns">
+                    <figcaption>Screenshot 1: Database table view.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4a/screenshot2.png" alt="Menu for editing property types and names">
+                    <figcaption>Screenshot 2: Property editing menu.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4a/screenshot3.png" alt="The filter configuration panel">
+                    <figcaption>Screenshot 3: Filter interface.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4a/screenshot4.png" alt="Table view with active priority and date filters">
+                    <figcaption>Screenshot 4: Multiple filters applied.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="next-steps">
+            <h2>Next Steps</h2>
+            <p>
+                In the next stages of this project, I will conduct a deeper usability analysis and propose redesign
+                ideas for the Notion database interface. The redesign will focus on improving discoverability,
+                simplifying property editing workflows, and making filtering more visible and easier to use.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Miantong Zhang | IS586 Assignment 4A</p>
+    </footer>
+
+</body>
+</html>

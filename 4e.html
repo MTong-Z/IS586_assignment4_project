@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4E - Final Redesigns</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">Assignment 4E</p>
+            <h1>Final Redesigns</h1>
+            <div class="header-info">
+                <p><strong>Author:</strong> Miantong Zhang</p>
+                <p><strong>Course:</strong> IS586</p>
+                <p><strong>System:</strong> Notion Database Interface</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="page-nav">
+        <a href="index.html">Home</a>
+        <a href="4a.html">4A</a>
+        <a href="4b.html">4B</a>
+        <a href="4c.html">4C</a>
+        <a href="4d.html">4D</a>
+        <a href="4e.html" aria-current="page">4E</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Final Redesign Overview</h2>
+            <p>
+                This page presents the final redesign outcome for the Notion database filtering workflow. It brings
+                together the findings from earlier analysis, heuristic evaluation, observational study, and first
+                draft exploration into a more polished and efficient interface proposal.
+            </p>
+            <p>
+                The final design focuses on making filtering easier to find, easier to understand, and more closely
+                aligned with the table-based interaction model used by the database interface.
+            </p>
+        </section>
+
+        <section>
+            <h2>Design Evolution</h2>
+            <p>
+                This project followed an iterative design process, where each version of the redesign was informed by
+                findings from earlier analysis and user observation. The evolution from Version 1 (first draft) to
+                Version 2 and the final design reflects a progressive refinement of usability, guided by both
+                empirical evidence and interaction design principles.
+            </p>
+            <div class="task-item">
+                <h3>Version 1: Initial Redesign from 4D</h3>
+                <p>
+                    The first draft focused on improving the discoverability of the filtering feature. It introduced a
+                    clearly labeled Filter button placed closer to the table, replaced the original icon-only control,
+                    made active filters more visible, and added lightweight first-time user help.
+                </p>
+                <p>
+                    While this version addressed discoverability, it still relied on a separate filter panel and a
+                    centralized toolbar. Users still needed to perform multiple steps to complete filtering tasks.
+                </p>
+            </div>
+            <div class="task-item">
+                <h3>Limitations Found in Version 1</h3>
+                <ul class="plain-list">
+                    <li>The toolbar contained too many options, increasing visual complexity.</li>
+                    <li>Filtering still required opening a separate panel, adding unnecessary interaction steps.</li>
+                    <li>The design did not fully align with the user's conceptual model of table-based interaction.</li>
+                    <li>User observations suggested that users expected filtering to happen directly within the table.</li>
+                </ul>
+            </div>
+            <div class="task-item">
+                <h3>Version 2: Improved Draft</h3>
+                <p>
+                    Version 2 introduced column-level filtering, allowing users to click directly on a column header
+                    such as Priority to apply filters. This reduced the need to locate a global filter control and
+                    matched the expectation that table-related actions should happen within the table itself.
+                </p>
+                <p>
+                    Active filters were also displayed as inline filter chips above the table, and the toolbar was
+                    simplified to reduce visible clutter and improve hierarchy.
+                </p>
+            </div>
+            <figure class="feature-figure">
+                <img src="images/4e/version2.png" alt="Version 2 redesign showing improved filtering directly connected to the table interface">
+                <figcaption>Version 2 redesign: column-level filtering and inline filter visibility improve efficiency and conceptual alignment.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Final Design</h2>
+            <p>
+                The final version refines the previous design by improving visual hierarchy and simplifying interaction
+                flow. While Version 2 introduced column-based filtering and inline filter visibility, the final design
+                further reduces visual complexity and makes key actions more immediately recognizable.
+            </p>
+            <p>
+                Filtering controls are now clearly visible both at the toolbar level and within each column,
+                supporting multiple interaction paths for different users. Active filters are emphasized through a
+                dedicated status bar, improving visibility of system state.
+            </p>
+            <p>
+                The final design better aligns with the table metaphor used in the interface. Users can directly
+                interact with columns to filter data, which matches their expectation that table-related actions
+                should occur within the table workspace. This reduces the number of steps required and improves
+                overall efficiency.
+            </p>
+            <p>
+                Overall, the redesign creates a more intuitive and streamlined filtering experience while preserving
+                the flexibility of the original system.
+            </p>
+            <figure class="feature-figure">
+                <img src="images/4e/final_version.png" alt="Final redesign of the Notion database interface with clearer filtering controls and improved visual hierarchy">
+                <figcaption>Final redesign: a more intuitive filtering workflow with clearer entry points, stronger system status visibility, and improved hierarchy.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>Before vs After</h2>
+            <div class="comparison-grid">
+                <article class="mini-card before-card">
+                    <h3>Before</h3>
+                    <ul class="plain-list">
+                        <li>Filter control hidden in top-right toolbar</li>
+                        <li>Icon-only design required users to guess functionality</li>
+                        <li>Filtering required multiple steps and menu navigation</li>
+                        <li>Active filters were difficult to notice</li>
+                    </ul>
+                </article>
+                <article class="mini-card after-card">
+                    <h3>After</h3>
+                    <ul class="plain-list">
+                        <li>Clearly labeled Filter controls and column-level filtering</li>
+                        <li>Direct interaction with table columns</li>
+                        <li>Inline filter chips show active conditions clearly</li>
+                        <li>Reduced steps for common filtering tasks</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Design Rationale and Conclusion</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Conceptual Model Alignment</h3>
+                    <p>The redesign aligns with the user's expectation that table actions should occur within the table workspace.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Discoverability</h3>
+                    <p>Labeled controls and contextual placement make filtering features easier to find.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Recognition Over Recall</h3>
+                    <p>Users no longer need to rely on memory to interpret small icons or hidden controls.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Efficiency and System Status</h3>
+                    <p>Direct filtering paths and visible filter chips reduce steps and make applied conditions easier to see.</p>
+                </article>
+            </div>
+            <p>
+                The design evolved from a simple visibility improvement in Version 1 to a more structurally aligned
+                interaction model in Version 2 and the final design. This progression shows how iterative
+                prototyping, user observation, and design theory can lead to a more effective and user-centered
+                interface.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Miantong Zhang | IS586 Assignment 4E</p>
+    </footer>
+
+</body>
+</html>

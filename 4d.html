@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4D - First Draft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">Assignment 4D</p>
+            <h1>First Draft</h1>
+            <div class="header-info">
+                <p><strong>Author:</strong> Miantong Zhang</p>
+                <p><strong>Course:</strong> IS586</p>
+                <p><strong>System:</strong> Notion Database Interface</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="page-nav">
+        <a href="index.html">Home</a>
+        <a href="4a.html">4A</a>
+        <a href="4b.html">4B</a>
+        <a href="4c.html">4C</a>
+        <a href="4d.html" aria-current="page">4D</a>
+        <a href="4e.html">4E</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Draft Overview</h2>
+            <p>
+                This first draft presents an early redesign proposal for the Notion database interface. Earlier phases
+                identified usability problems related to discoverability, efficiency, terminology, and visibility of
+                system status.
+            </p>
+            <p>
+                The observational study showed that a participant struggled most with locating the filter feature,
+                even though they could use it easily once it was found. The purpose of this draft is to explore
+                practical interface improvements while preserving Notion's clean and flexible design language.
+            </p>
+        </section>
+
+        <section>
+            <h2>Design Theory Support</h2>
+            <p>
+                The Notion database uses a table metaphor. Users therefore expect table-related actions, such as filtering, to be located near the table. The redesign moves filtering controls into the table workspace to better match the user’s conceptual model.
+            </p>
+        </section>
+
+        <section>
+            <h2>Summary of Prior Findings</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Discoverability Problems</h3>
+                    <p>Filter controls were difficult for new users to notice.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Location Mismatch</h3>
+                    <p>Users expected table-related tools to be located near the table itself because the database presents itself as a table workspace.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Too Many Steps</h3>
+                    <p>Important actions required too many clicks through nested menus, which made table-related tasks feel disconnected from the table.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Weak Visibility</h3>
+                    <p>Active filters were too subtle and easy to overlook, increasing the learning curve and weakening the table metaphor.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Redesign Goals</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>1. Improve Discoverability</h3>
+                    <p>Make filtering tools more obvious and easier to find.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>2. Reduce Task Time</h3>
+                    <p>Lower the number of steps required for common filtering actions.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>3. Match User Expectations</h3>
+                    <p>Place controls inside the table workspace so the interface better matches the user's conceptual model.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>4. Improve Learnability</h3>
+                    <p>Support first-time database users with clearer labels and lightweight onboarding near the table area.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>First Draft Screens</h2>
+            <figure class="feature-figure">
+                <img src="images/4d/redesign_first_draft.png" alt="First draft redesign showing a new main table view, a simplified filter panel, and a first-time user help prompt for Notion databases">
+                <figcaption>First draft redesign: main table view, simplified filter panel, and first-time user help prompt.</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>First Draft Concepts</h2>
+            <div class="task-item">
+                <h3>Screen 1: Main Table View Redesign</h3>
+                <p>
+                    The main toolbar is placed directly above the table with labeled buttons for New Entry, Sort,
+                    Filter, Group, and Properties. The Filter button is visually emphasized, and active filters are
+                    displayed clearly below the toolbar.
+                </p>
+                <p>
+                    This change reduces search time and better matches user expectations by placing controls inside the
+                    same workspace as the table. Because the database uses a table metaphor, users are more likely to
+                    look for filtering actions in this location first.
+                </p>
+            </div>
+            <div class="task-item">
+                <h3>Screen 2: Filter Panel Redesign</h3>
+                <p>
+                    Selecting Filter opens a simplified builder that uses plain language, such as “Show tasks where”
+                    and “Due Date is within This Week.” The layout supports multiple conditions and includes clear
+                    actions for adding filters and applying them.
+                </p>
+                <p>
+                    This reduces cognitive load and presents filtering logic more clearly than the current interface,
+                    while still feeling connected to the table-based task the user is performing.
+                </p>
+            </div>
+            <div class="task-item">
+                <h3>Screen 3: First-Time User Help</h3>
+                <p>
+                    A lightweight contextual prompt introduces the filter feature to first-time users and explains what
+                    it does in simple language.
+                </p>
+                <p>
+                    This onboarding pattern supports feature discovery without adding heavy tutorial flows, and it helps
+                    first-time users understand that filtering is a table-related action available within the table
+                    workspace.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Design Rationale</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Visibility of System Status</h3>
+                    <p>Active filters are clearly shown below the toolbar instead of being visually understated.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Recognition Rather Than Recall</h3>
+                    <p>Users see a labeled Filter button rather than needing to remember the meaning of small icons.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Match Between System and Real World</h3>
+                    <p>The redesign follows the table metaphor by placing filtering tools near the table, where users expect table-related actions to appear.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Flexibility and Efficiency of Use</h3>
+                    <p>Simple tasks require fewer steps while the interface still supports multiple filters inside a workspace that feels more conceptually consistent.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Why This Is Only a First Draft</h2>
+            <p>
+                This version intentionally focuses on the filtering workflow because it was the strongest issue
+                discovered during testing. It does not redesign the entire Notion system.
+            </p>
+            <p>
+                Later iterations may explore property editing improvements, better warnings before changing property
+                types, stronger labels for advanced features, and mobile responsive controls.
+            </p>
+        </section>
+
+        <section>
+            <h2>Reflection on the Draft Process</h2>
+            <p>
+                Creating an early prototype helped transform abstract findings into concrete interface decisions. Many
+                usability problems can be improved through better placement, wording, and visibility rather than
+                adding more features. In this draft, the table metaphor became an important design guide for deciding
+                where filtering controls should be placed.
+            </p>
+        </section>
+
+        <section>
+            <h2>Planned Next Steps for 4E</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Refine Layout and Hierarchy</h3>
+                    <p>Adjust spacing, hierarchy, and visual emphasis for a more polished final presentation.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Test Filter Discoverability</h3>
+                    <p>Evaluate whether users notice the Filter control faster in the revised design.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Improve Property Management</h3>
+                    <p>Expand the redesign to include clearer property-editing interactions.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>Build the Final Prototype</h3>
+                    <p>Create a more polished high-fidelity version with before-and-after comparison views.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Conclusion</h2>
+            <p>
+                The first draft redesign improves the Notion database filtering experience by making controls easier
+                to find, easier to understand, and closer to the user's main workspace.
+            </p>
+            <p>
+                It directly responds to evidence gathered in earlier assignments and is supported by the idea that a
+                table-based interface should keep table-related actions near the table itself. This provides a strong
+                foundation for the final redesign.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Miantong Zhang | IS586 Assignment 4D</p>
+    </footer>
+
+</body>
+</html>

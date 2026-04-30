@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 4B - Interface Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">Assignment 4B</p>
+            <h1>Interface Analysis</h1>
+            <div class="header-info">
+                <p><strong>Author:</strong> Miantong Zhang</p>
+                <p><strong>Course:</strong> IS586</p>
+                <p><strong>System:</strong> Notion Database Interface</p>
+            </div>
+        </div>
+    </header>
+
+    <nav class="page-nav">
+        <a href="index.html">Home</a>
+        <a href="4a.html">4A</a>
+        <a href="4b.html" aria-current="page">4B</a>
+        <a href="4c.html">4C</a>
+        <a href="4d.html">4D</a>
+        <a href="4e.html">4E</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Introduction</h2>
+            <p>
+                For Assignment 4B, I analyzed the current Notion database interface and compared it with two
+                additional existing applications: Trello and Google Sheets.
+            </p>
+            <p>
+                The purpose of this analysis is to better understand the strengths and weaknesses of Notion's current
+                interface, especially in relation to filtering and property management. By comparing Notion with other
+                systems that solve similar organizational problems in different ways, it becomes easier to identify
+                redesign opportunities for later phases of the project.
+            </p>
+            <p>
+                The selected competitor systems are Trello and Google Sheets. These systems were chosen because all
+                three platforms allow users to organize information, manage tasks or data, and apply filters or
+                categorization tools. The comparison focuses specifically on how each system supports visibility,
+                clarity of language, recognition of controls, efficiency of interaction, and minimalist design.
+            </p>
+        </section>
+
+        <section>
+            <h2>Analysis Method</h2>
+            <div class="task-item">
+                <h3>Heuristic Evaluation</h3>
+                <p>
+                    This heuristic evaluation applies selected usability principles from Nielsen Norman Group that are
+                    most relevant to the Notion database workflow, especially for filtering and property management.
+                </p>
+                <ul class="plain-list">
+                    <li><strong>Visibility of system status:</strong> Active filters are shown, but the labels are subtle and easy to overlook.</li>
+                    <li><strong>Match between system and real world:</strong> Terms such as Property, Relation, and Rollup can feel too technical for beginners.</li>
+                    <li><strong>Recognition rather than recall:</strong> Important controls like filtering tools are visually understated and harder to recognize quickly.</li>
+                    <li><strong>Flexibility and efficiency of use:</strong> The interface is powerful for advanced users, but simple tasks often require several steps.</li>
+                    <li><strong>Aesthetic and minimalist design:</strong> The clean visual style is a strength, but it can reduce discoverability of key controls.</li>
+                </ul>
+                <p>
+                    Overall, the heuristic evaluation suggests that Notion's redesign opportunity is not to add more
+                    features, but to present existing features with stronger clarity, visibility, and efficiency.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Tasks Tested</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>1. Create a sample workspace</h3>
+                    <p>Used to observe how clearly each system communicates structure and available actions for first-time setup.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>2. Filter items with Priority = High</h3>
+                    <p>Used to evaluate recognition of filter controls and visibility of system status after filtering is applied.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>3. Apply multiple filters</h3>
+                    <p>Used to assess whether more complex filtering stays understandable and efficient.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>4. Edit labels, fields, or property types</h3>
+                    <p>Used to examine terminology, menu clarity, and how much recall is required to find editing tools.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>5. Observe active filter visibility</h3>
+                    <p>Directly tests the heuristic of visibility of system status and whether users can understand why content changes.</p>
+                </article>
+                <article class="mini-card">
+                    <h3>6. Evaluate learnability</h3>
+                    <p>Used to judge whether the interface supports recognition rather than recall and uses beginner-friendly language.</p>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Target System Analysis: Notion</h2>
+            <p>
+                Notion is a productivity and workspace platform that combines notes, databases, pages, and
+                collaboration tools. Its database system supports multiple views such as tables, boards, calendars,
+                and lists. For this project, the focus area is filtering and property management, analyzed through the
+                five heuristic principles identified above.
+            </p>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Heuristic Strengths</h3>
+                    <ul class="plain-list">
+                        <li><strong>Flexibility and efficiency:</strong> The system supports powerful custom views, fields, and workflows for advanced users.</li>
+                        <li><strong>Aesthetic and minimalist design:</strong> The interface is visually clean, modern, and polished.</li>
+                        <li><strong>System structure:</strong> Multiple views such as table, board, list, and calendar support varied work styles.</li>
+                        <li><strong>Integrated environment:</strong> Databases, notes, and tasks work together in one workspace.</li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h3>Heuristic Weaknesses</h3>
+                    <ul class="plain-list">
+                        <li><strong>Visibility of system status:</strong> Active filters are present, but they are too subtle to notice quickly.</li>
+                        <li><strong>Match between system and real world:</strong> Terms such as Property, Relation, and Rollup may confuse beginners.</li>
+                        <li><strong>Recognition rather than recall:</strong> Important tools such as filtering and property editing are visually understated.</li>
+                        <li><strong>Flexibility and efficiency:</strong> Simple tasks often require several clicks through layered menus.</li>
+                        <li><strong>Aesthetic and minimalist design:</strong> Minimalism improves appearance, but it weakens discoverability.</li>
+                        <li><strong>Error prevention:</strong> Changing property types can affect data without strong warnings.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Competitor Analysis: Trello</h2>
+            <p>
+                Trello is primarily a visual task management platform based on cards and boards. It emphasizes
+                workflow simplicity and progress tracking. In heuristic terms, Trello is useful because it makes many
+                controls and states more immediately visible than Notion.
+            </p>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Heuristic Strengths</h3>
+                    <ul class="plain-list">
+                        <li><strong>Visibility of system status:</strong> Labels, columns, and card states are easy to scan.</li>
+                        <li><strong>Recognition rather than recall:</strong> Important controls and categories are visually obvious.</li>
+                        <li><strong>Match between system and real world:</strong> Board and card metaphors are beginner-friendly.</li>
+                        <li><strong>Flexibility and efficiency:</strong> Simple task management workflows are fast and direct.</li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h3>Heuristic Weaknesses</h3>
+                    <ul class="plain-list">
+                        <li><strong>Flexibility:</strong> The system is less capable for structured database tasks.</li>
+                        <li><strong>Efficiency for advanced work:</strong> Limited property controls reduce support for complex information management.</li>
+                        <li><strong>Aesthetic and minimalist design:</strong> The filter sidebar can feel crowded when many options are shown together.</li>
+                        <li><strong>Scalability:</strong> The interface is weaker when tasks become more data-heavy and less card-based.</li>
+                    </ul>
+                </article>
+                <article class="mini-card comparison-note">
+                    <h3>Comparison with Notion Through Heuristics</h3>
+                    <p>
+                        Trello performs better than Notion on visibility of system status, recognition rather than
+                        recall, and match between system and real world because its board structure, labels, and task
+                        cues are easier for beginners to interpret.
+                    </p>
+                    <p>
+                        Notion performs better than Trello on flexibility and advanced structure, but Trello offers a
+                        clearer model of where actions are and what state the system is currently in.
+                    </p>
+                </article>
+            </div>
+            <div class="screenshot-grid">
+                <figure>
+                    <img src="images/4b/TRELLO/Screenshot 2026-04-22 at 1.19.56 AM.png" alt="Trello board interface showing cards arranged in columns">
+                    <figcaption>Trello Screenshot 1: Board layout and card organization.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4b/TRELLO/Screenshot 2026-04-22 at 1.20.23 AM.png" alt="Trello filtering or board controls interface">
+                    <figcaption>Trello Screenshot 2: Controls and filtering workflow.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4b/TRELLO/Screenshot 2026-04-22 at 1.20.52 AM.png" alt="Trello view showing labels and task management details">
+                    <figcaption>Trello Screenshot 3: Visible labels and task details.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Competitor Analysis: Google Sheets</h2>
+            <p>
+                Google Sheets is a spreadsheet-based data management tool focused on rows, columns, formulas, sorting,
+                and filtering. In this comparison, it is most useful as a reference for efficiency, direct control,
+                and visibility of data operations.
+            </p>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Heuristic Strengths</h3>
+                    <ul class="plain-list">
+                        <li><strong>Visibility of system status:</strong> Filtering and sorting operations are more directly indicated.</li>
+                        <li><strong>Flexibility and efficiency:</strong> Editing, sorting, and bulk changes are fast and precise.</li>
+                        <li><strong>Recognition:</strong> Spreadsheet conventions are familiar to many users.</li>
+                        <li><strong>Control:</strong> Values, formulas, and formatting are managed with strong precision.</li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h3>Heuristic Weaknesses</h3>
+                    <ul class="plain-list">
+                        <li><strong>Match between system and real world:</strong> Spreadsheet logic can feel technical to beginners.</li>
+                        <li><strong>Aesthetic and minimalist design:</strong> The interface is functional but less visually inviting than Notion.</li>
+                        <li><strong>Learnability:</strong> Many menus and tools can overwhelm new users.</li>
+                        <li><strong>Task support:</strong> It lacks the multi-view task management model that Notion provides.</li>
+                    </ul>
+                </article>
+                <article class="mini-card comparison-note">
+                    <h3>Comparison with Notion Through Heuristics</h3>
+                    <p>
+                        Google Sheets performs better than Notion on direct efficiency for filtering, sorting, and raw
+                        data editing. It makes data operations more explicit and reduces the number of steps needed for
+                        precise control.
+                    </p>
+                    <p>
+                        Notion performs better on aesthetic quality, workspace integration, and support for broader task
+                        management. However, Google Sheets provides a stronger model for visible and efficient data
+                        operations.
+                    </p>
+                </article>
+            </div>
+            <div class="screenshot-grid">
+                <figure>
+                    <img src="images/4b/GOOGLE SHEETS/Screenshot 2026-04-22 at 11.43.56 AM.png" alt="Google Sheets spreadsheet interface with rows and columns">
+                    <figcaption>Google Sheets Screenshot 1: Spreadsheet structure and direct editing.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4b/GOOGLE SHEETS/Screenshot 2026-04-22 at 11.44.27 AM.png" alt="Google Sheets filter or toolbar interaction">
+                    <figcaption>Google Sheets Screenshot 2: Filtering and toolbar controls.</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/4b/GOOGLE SHEETS/Screenshot 2026-04-22 at 11.44.47 AM.png" alt="Google Sheets interface showing data management options">
+                    <figcaption>Google Sheets Screenshot 3: Data operations and control options.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Comparison Summary</h2>
+            <div class="comparison-grid">
+                <article class="mini-card">
+                    <h3>Notion</h3>
+                    <ul class="plain-list">
+                        <li>Strong flexibility and workspace integration</li>
+                        <li>Visually polished minimalist design</li>
+                        <li>Weaker discoverability and status visibility</li>
+                        <li>Less efficient for simple filtering and property edits</li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h3>Trello</h3>
+                    <ul class="plain-list">
+                        <li>Strong visibility of state</li>
+                        <li>High recognition and easy onboarding</li>
+                        <li>Clear task-oriented language and structure</li>
+                        <li>Less flexible for database-heavy work</li>
+                    </ul>
+                </article>
+                <article class="mini-card">
+                    <h3>Google Sheets</h3>
+                    <ul class="plain-list">
+                        <li>High efficiency and direct control</li>
+                        <li>Clearer filtering and sorting feedback</li>
+                        <li>Strong precision for data operations</li>
+                        <li>More technical and less beginner-friendly</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Findings</h2>
+            <p>
+                The comparison shows that Notion's main usability problems are closely tied to the heuristic issues
+                identified earlier. The system is not weak because it lacks features. Instead, it is weaker in how
+                features are presented, labeled, and surfaced during common tasks.
+            </p>
+            <p>
+                Compared with Trello, Notion is more powerful but performs worse on recognition, visibility of system
+                status, and beginner-friendly language. Compared with Google Sheets, Notion is more visually polished
+                and flexible, but less efficient and less direct when users need clear filtering and precise data
+                control.
+            </p>
+            <p>
+                This suggests that Notion's redesign should preserve flexibility while improving visibility of active
+                filters, using clearer terminology, reducing the number of steps for common tasks, and making key
+                controls easier to recognize without relying on memory.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Miantong Zhang | IS586 Assignment 4B</p>
+    </footer>
+
+</body>
+</html>
